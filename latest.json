@@ -1,0 +1,10 @@
+{
+  "version": "2.0.6",
+  "min_base_version": "2.0.0",
+  "built_at": "2026-12-30 11:43:12",
+  "file": "TelemetrySystem_patch_v2.0.6.zip",
+  "url": "TelemetrySystem_patch_v2.0.6.zip",
+  "sha256": "fe8b0cacc1e9347d04f8864aa052f4f877ab0451b19c5b1a7ee8367025e7ca29",
+  "size_bytes": 1307198,
+  "notes": "增加稳压源控制"
+}
