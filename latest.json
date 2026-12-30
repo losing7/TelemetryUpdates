@@ -6,5 +6,5 @@
   "url": "TelemetrySystem_patch_v2.0.6.zip",
   "sha256": "8182af7a556ffb91a8fc969922f944df4ff1d9fb0f0e673eaf57d062c03d05f5",
   "size_bytes": 1307281,
-  "notes": "新增 K/b 参数批量标定工作台；重做稳压源控制仪表盘布局并新增电压步进控制"
+  "notes": "稳压源控制电压步进控制"
 }
