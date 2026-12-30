@@ -11,7 +11,7 @@ TelemetrySystem 在线更新分发仓库，用于存放最新版本清单（`lat
 
 1. 打开 TelemetrySystem 软件，点击右上角 **「软件更新」**。
 2. 在 **「在线更新」** 输入框中填写以下地址：
-     https://github.com/losing7/TelemetryUpdates/releases/latest/download
+     https://cdn.jsdelivr.net/gh/losing7/TelemetryUpdates@main
 3. 点击 **「检查更新」**，检测到新版本后按提示下载并安装。
 4. 点击 **「立即重启生效」** 完成升级。
 
