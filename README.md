@@ -10,8 +10,7 @@ TelemetrySystem 更新仓库，存放最新版本清单与补丁包。
 ## 客户端在线更新方法
 
 1. 打开 TelemetrySystem 软件，点击右上角 「软件更新」。
-2. 在 「在线更新」 输入框中写以下地址：
-     https://cdn.jsdelivr.net/gh/losing7/TelemetryUpdates@main
+2. 在 「在线更新」 
 3. 点击 「检查更新」，检测到新版本后按提示下载并安装。
 4. 点击 「立即重启生效」 完成升级。
 
