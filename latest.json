@@ -1,10 +1,10 @@
 {
-  "version": "2.0.7",
+  "version": "2.0.8",
   "min_base_version": "2.0.0",
-  "built_at": "2026-12-30 18:01:21",
-  "file": "TelemetrySystem_patch_v2.0.7.zip",
-  "url": "TelemetrySystem_patch_v2.0.7.zip",
-  "sha256": "e56ae5ef0144d0b3e4739bc25e23555286196a49c54522826cc42840ec9ed1d0",
-  "size_bytes": 1333422,
+  "built_at": "2026-12-31 14:23:35",
+  "file": "TelemetrySystem_patch_v2.0.8.zip",
+  "url": "TelemetrySystem_patch_v2.0.8.zip",
+  "sha256": "e0b3b46bd7bd2ca9d5f70b86ee75d30a274bf07da93cca1c678bd86777f4e8b3",
+  "size_bytes": 1344619,
   "notes": "改善了部分功能。"
 }
