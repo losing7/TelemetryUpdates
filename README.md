@@ -1,19 +1,19 @@
 # TelemetryUpdates
 
-TelemetrySystem 在线更新分发仓库，用于存放最新版本清单（`latest.json`）与补丁包（`TelemetrySystem_patch_v*.zip`）。
+TelemetrySystem 更新仓库，存放最新版本清单与补丁包。
 
 ## 目录文件说明
 
-- `latest.json`：最新版本清单（版本号、下载文件名、校验值与更新说明）
-- `TelemetrySystem_patch_v*.zip`：对应版本的补丁包
+- `latest.json`：新版本清单（版本号与更新说明）
+- `TelemetrySystem_patch_v*.zip`：对应版本的补丁
 
 ## 客户端在线更新方法
 
-1. 打开 TelemetrySystem 软件，点击右上角 **「软件更新」**。
-2. 在 **「在线更新」** 输入框中填写以下地址：
+1. 打开 TelemetrySystem 软件，点击右上角 「软件更新」。
+2. 在 「在线更新」 输入框中写以下地址：
      https://cdn.jsdelivr.net/gh/losing7/TelemetryUpdates@main
-3. 点击 **「检查更新」**，检测到新版本后按提示下载并安装。
-4. 点击 **「立即重启生效」** 完成升级。
+3. 点击 「检查更新」，检测到新版本后按提示下载并安装。
+4. 点击 「立即重启生效」 完成升级。
 
 离线更新说明
 
